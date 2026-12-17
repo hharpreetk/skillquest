@@ -32,7 +32,7 @@ header{background:linear-gradient(135deg,#4f46e5,#6366f1 55%,#7c3aed);color:#fff
 .top button:hover{background:rgba(255,255,255,.24)}
 .top button:active{transform:scale(.94)}
 .ti{display:flex;gap:6px}
-.hrow{display:flex;align-items:center;gap:10px;margin:8px 0 6px;cursor:pointer}
+.hrow{display:flex;align-items:center;gap:10px;margin:8px 0 6px}
 .hav{width:46px;height:46px;border-radius:13px;flex:none;display:grid;place-items:center;overflow:hidden;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.32),0 4px 10px -4px rgba(0,0,0,.35)}
 .hav svg{width:40px;height:40px}
 svg.chr{animation:hb 1.6s ease-in-out infinite alternate;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25))}svg.chr.lock{animation:none;filter:none}svg.chr.r3{filter:drop-shadow(0 0 8px #ff8a00)}svg.chr.r4{animation:hb 1.4s ease-in-out infinite alternate,glw 2s ease-in-out infinite}
@@ -135,10 +135,6 @@ nav button.on{background:color-mix(in srgb,var(--brand) 12%,transparent);color:v
 .rpa,.rpc{width:46px;height:46px;border-radius:50%;margin:0 auto 2px;display:grid;place-items:center;background:var(--bg);border:1px solid var(--line);font-weight:700;overflow:hidden}
 .rpn.cur .rpa{background:linear-gradient(135deg,#fcd34d,#f59e0b);border-color:transparent;color:#451a03;box-shadow:0 0 0 2px var(--card),0 0 12px color-mix(in srgb,var(--yellow) 60%,transparent)}
 .rpn.evo .rpc{background:color-mix(in srgb,var(--yellow) 18%,var(--card));border-color:color-mix(in srgb,var(--yellow) 50%,var(--line))}
-.herop{display:flex;align-items:center;gap:12px;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.3);border-color:rgba(255,255,255,.25)}
-.hbig svg{display:block;width:104px;height:104px;filter:drop-shadow(0 5px 5px rgba(0,0,0,.3))}
-.hinfo h2{font-size:1.25rem}.hinfo>div{font-weight:600;font-size:.84rem}
-.nxf{margin-top:6px;background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:6px 10px;font-size:.78rem;display:flex;align-items:center;gap:8px}.mys{flex:none}
 .road svg{width:100%;height:auto;display:block}.av{animation:bob 1.8s infinite alternate}
 @keyframes bob{to{transform:translateY(-6px)}}
 #pop,#jpop{position:fixed;inset:0;z-index:30;display:none;place-items:center;background:rgba(15,23,42,.58);backdrop-filter:blur(6px);padding:16px}
@@ -216,14 +212,7 @@ nav button.on{background:color-mix(in srgb,var(--brand) 12%,transparent);color:v
 .srow{display:flex;align-items:center;gap:8px;margin:5px 0}.srow .sn{flex:0 0 34%;font-weight:600;font-size:.84rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.srow .bar{flex:1;height:8px}
 .drophint{border:1px dashed var(--line);border-radius:10px;padding:12px;text-align:center;color:var(--mute);font-size:.84rem;font-weight:600}
 h3.sec{margin:14px 2px 7px;font-size:.84rem;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
-.coll{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.cc{background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;box-shadow:var(--shSm)}
-.cc b{display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:.84rem;line-height:1.2}.cc small{color:var(--mute);font-weight:600;font-size:.68rem}
-.cc svg{display:block;margin:0 auto;width:58px;height:58px}
-.cc.r0{border-color:#9aa4b2}.cc.r1{border-color:#3da9fc}.cc.r2{border-color:#a855f7}.cc.r3{border-color:#ff8a00}.cc.r4{border-color:#ffb800;box-shadow:0 0 12px rgba(255,184,0,.35)}
-.cc.now{outline:2px solid var(--green);outline-offset:2px}.cc.lk b{color:var(--mute)}
 .rar{display:inline-block;color:#fff;font:700 .7rem 'Inter',sans-serif;padding:2px 9px;border-radius:99px;margin:3px 0;text-shadow:none}
-.tagl{font-size:.78rem;font-weight:600;opacity:.92}
 .shk{animation:shk .35s infinite}@keyframes shk{25%{transform:translateX(-5px) rotate(-3deg)}75%{transform:translateX(5px) rotate(3deg)}}
 ::-webkit-scrollbar{width:7px;height:7px}
 ::-webkit-scrollbar-thumb{background:color-mix(in srgb,var(--mute) 35%,transparent);border-radius:99px;border:2px solid transparent}
@@ -320,7 +309,7 @@ nav button span{display:grid;place-items:center;margin:0 auto 2px;height:18px}
 <body>
 <header><div class="hin">
  <div class="top"><h1><span class="logo-ic"><svg class="ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>SkillQuest</h1><div class="ti"><button id="snd" data-act="snd" aria-label="Sound on or off"></button><button data-t="cal" aria-label="Calendar"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></button><button data-t="set" aria-label="Settings"><svg class="ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></div></div>
- <div class="hrow" data-t="char" role="button" aria-label="Open character">
+ <div class="hrow">
   <div id="hAv" class="hav"></div>
   <div class="hmid"><div class="hl"><b id="hLv">Lv 1</b><span id="hNm"></span></div><div class="bar"><i id="xpBar"></i></div><div class="hx"><span id="hXp"></span><span id="hNext"></span></div></div>
   <div class="hs"><b><span class="flame" id="fl"><svg class="ico" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span><span id="sSt">0</span></b><small>day streak</small></div>
@@ -336,7 +325,6 @@ nav button span{display:grid;place-items:center;margin:0 auto 2px;height:18px}
   <section class="tab" id="t-proj"></section>
   <section class="tab" id="t-cal"></section>
   <section class="tab" id="t-set"></section>
-  <section class="tab" id="t-char"></section>
 </div>
 
 <nav><div class="in">
@@ -552,11 +540,9 @@ function charSVG(k,z,lock){
  const c=STAGES[k],id='cg'+(++CGN),rc=RARC[c.r];
  return '<svg class="chr r'+c.r+'" width="'+z+'" height="'+z+'" viewBox="0 0 512 512" role="img" aria-label="'+esc(c.n)+'"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+c.a+'"/><stop offset="1" stop-color="'+c.b+'"/></linearGradient><radialGradient id="'+id+'r"><stop offset="0" stop-color="'+c.a+'" stop-opacity=".6"/><stop offset=".7" stop-color="'+c.b+'" stop-opacity=".18"/><stop offset="1" stop-color="'+c.b+'" stop-opacity="0"/></radialGradient></defs><circle cx="256" cy="256" r="252" fill="url(#'+id+'r)"/>'+(c.r>=3?'<circle cx="256" cy="256" r="236" fill="none" stroke="'+rc+'" stroke-width="6" stroke-dasharray="4 18" stroke-linecap="round" opacity=".9"/>':'')+'<g transform="translate(256 262) scale(.74) translate(-256 -256)"><path d="'+c.d+'" fill="#000" opacity=".28" transform="translate(12 18)"/><path d="'+c.d+'" fill="#fff" stroke="#fff" stroke-width="26" stroke-linejoin="round"/><path d="'+c.d+'" fill="url(#'+id+')"/></g></svg>'}
 const charAt=(k,x,y,z,lock)=>charSVG(k,z,lock).replace('<svg ','<svg x="'+x+'" y="'+y+'" ');
-function collHTML(){const L=lvl(),cur=stage().k;
- return '<h3 class="sec">Character collection</h3><p class="note">'+STAGES.filter(q=>L>=q.l).length+'/'+STAGES.length+' forms</p><div class="coll">'+STAGES.map(q=>{const u=L>=q.l;return '<div class="cc'+(u?' r'+q.r:' lk')+(q.k===cur?' now':'')+'">'+charSVG(q.k,78,!u)+'<b>'+(u?esc(q.n):'???')+'</b><small>'+(u?RARN[q.r]:'Unlocks at Lv '+q.l)+'</small></div>'}).join('')+'</div>'}
 const DQ=3,DQX=75,APX=20;
 let CURT='today',MAINT='today';
-function openTab(t){CURT=t;if(t!=='cal'&&t!=='set'&&t!=='char')MAINT=t;const navOf=t==='apps'?'jobs':t;
+function openTab(t){CURT=t;if(t!=='cal'&&t!=='set')MAINT=t;const navOf=t==='apps'?'jobs':t;
  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===navOf));
  document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('on',s.id==='t-'+t));
  if(t==='road')setTimeout(()=>{const c=$('cur');c&&c.scrollIntoView&&c.scrollIntoView({block:'center'})},60);else window.scrollTo(0,0)}
@@ -637,11 +623,6 @@ const jPct=j=>{const ks=jKs(j);return ks.length?ks.reduce((a,k)=>a+kPct(k),0)/ks
 const hs=t=>{let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;return h};
 let JT='',JSEL=[],TFLIP=false;
 
-function charHTML(){
- const L=lvl(),st=stage(),nx=STAGES.find(q=>q.l>L),bg=BGS.find(b=>b.id===S.equip.bg&&L>=b.l)||BGS[0];
- return BACK+'<div class="card herop" style="background:'+bg.css+'"><div class="hbig">'+charSVG(st.k,140)+'</div><div class="hinfo"><h2>'+esc(st.n)+'</h2><div>Lv '+L+' · '+S.xp.toLocaleString()+' XP</div><div>'+(L<MAXL?(need(L)-(S.xp-thr(L))).toLocaleString()+' XP → Lv '+(L+1):'Max level')+'</div><span class="rar" style="background:'+RARC[st.r]+'">'+RARN[st.r]+'</span><div class="tagl">'+esc(st.perk)+'</div>'+(nx?'<div class="nxf"><div class="mys">'+charSVG(0,44,true)+'</div><div>Lv '+nx.l+' awakening<br><small>'+thr(nx.l).toLocaleString()+' XP</small></div></div>':'')+'</div></div>'
- +'<div class="chips">'+BGS.map(b=>{const u=L>=b.l;return '<button class="chip'+(S.equip.bg===b.id&&u?' on':'')+(u?'':' dim')+'" '+(u?'data-eb="'+b.id+'"':'disabled')+'>'+(u?'':ico('lock',12)+' ')+esc(b.n)+(u?'':' · Lv '+b.l)+'</button>'}).join('')+'</div>'
- +collHTML()}
 function roadHTML(){
  return rmMapHTML()}
 let RMEN=null,RMET=null,RMEDIT=false,RMNEW=false,RMREN=false;
@@ -1276,7 +1257,7 @@ function render(){
       (ts.length?ts.map(t=>ET===t.id?'<div class="task"><input class="t-edit" id="et-'+t.id+'" maxlength="80" value="'+esc(t.text)+'"><button class="btn" data-ets="'+t.id+'" style="min-height:30px;padding:0 10px">Save</button><button class="x" data-etc="1" aria-label="Cancel">✕</button></div>':'<div class="task'+(dn[t.id]?' d':'')+'"><div class="bx" data-tg="'+t.id+'" role="checkbox" aria-checked="'+!!dn[t.id]+'" aria-label="Complete task" tabindex="0">'+(dn[t.id]?'✓':'')+'</div><div class="t">'+esc(t.text)+'</div><button class="x" data-et="'+t.id+'" aria-label="Edit task">'+ico('edit',12)+'</button><button class="x" data-del="'+t.id+'" aria-label="Delete task">✕</button></div>').join(''):'<div class="empty">No tasks yet.</div>')+
       '<div class="add"><input id="in-'+k.id+'" maxlength="80" placeholder="New '+esc(k.name)+' task"><button class="btn" data-add="'+k.id+'">Add</button></div></div>'
    }).join('')+'<div class="card"><div class="add" style="margin-top:0"><input id="nsN" maxlength="20" placeholder="Add new skill..."><input id="nsC" type="color" value="#6366f1" style="flex:0 0 38px;padding:2px" aria-label="Color"><button class="btn" data-act="addskill">'+ico('plus',14)+' Skill</button></div><div class="sk-pick">'+SKILL_ICONS.map(ic=>'<button class="sk-opt'+(NSICON===ic?' on':'')+'" data-nsi="'+ic+'" aria-label="'+ic+'">'+ico(ic,14)+'</button>').join('')+'</div></div>';
-  $('t-road').innerHTML=roadHTML();$('t-char').innerHTML=charHTML();$('t-jobs').innerHTML=jobsHTML();$('t-proj').innerHTML=projHTML();$('t-cal').innerHTML=BACK+calHTML();$('t-journal').innerHTML=journalHTML();
+  $('t-road').innerHTML=roadHTML();$('t-jobs').innerHTML=jobsHTML();$('t-proj').innerHTML=projHTML();$('t-cal').innerHTML=BACK+calHTML();$('t-journal').innerHTML=journalHTML();
   if(JOPEN)renderJournalModal();
 
   const th=S.theme||'auto';
@@ -1321,7 +1302,6 @@ document.addEventListener('click',e=>{
   const ets=t.closest('[data-ets]');if(ets){saveTaskEdit(ets.dataset.ets);return}
   const thm=t.closest('[data-theme]');if(thm){S.theme=thm.dataset.theme;applyTheme();save();render();return}
   const eq=t.closest('[data-eq]');if(eq){const g=GEAR.find(x=>x.id===eq.dataset.eq);if(g&&lvl()>=g.l){S.equip[g.slot]=S.equip[g.slot]===g.id?null:g.id;save();render()}return}
-  const eb=t.closest('[data-eb]');if(eb){const b=BGS.find(x=>x.id===eb.dataset.eb);if(b&&lvl()>=b.l){S.equip.bg=b.id;save();render()}return}
   const dl=t.closest('[data-del]');if(dl){const t0=S.tasks.find(x=>x.id===dl.dataset.del);ask('Delete this task?',(t0?t0.text:'')+(t0&&(S.done[key(0)]||{})[t0.id]?' (checked today, so its XP will be removed)':''),'Delete',()=>delTask(dl.dataset.del));return}
   const tk=t.closest('[data-tg]');if(tk){toggle(tk.dataset.tg);return}
   const ad=t.closest('[data-add]');if(ad){addTask(ad.dataset.add);return}
