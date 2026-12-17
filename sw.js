@@ -1,5 +1,5 @@
 /* SkillQuest service worker. Bump CACHE_VERSION whenever you change any file so installed apps update. */
-const CACHE_VERSION = 'v17';
+const CACHE_VERSION = 'v18';
 const CACHE = 'skillquest-' + CACHE_VERSION;
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png', 'favicon-32.png'];
 
